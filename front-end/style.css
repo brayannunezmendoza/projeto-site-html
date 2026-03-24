@@ -1,0 +1,65 @@
+.Cabeçalho {
+    /* Comentarios  */
+
+
+    /*cor de fundo/exemplo de fundo de um label do java*/
+    background-color: #333;
+    /*cor/exemplo da cor de fundo de um texto*/
+    color: white;
+    /*posiciona o espaço ao redor do cabeçalho/ cima, direita, baixo, esquerda*/
+    /*se tiver apenas um valor, ele será aplicado a todos os lados*/
+    /*se tiver dois valores, o primeiro será aplicado acima e abaixo e o segundo as laterais*/
+    padding: 10px 25px 10px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+/*caso queira estilizar o menu dentro do cabeçalho prcisa ser
+ponto seguido da classe maior seguido do*/
+
+menu{
+    /*comentarios*/
+    /*remove as bolinhas do menu*/
+    list-style: none;
+    /*exibe os itens do menu em linha*/
+    display: flex;
+    /*espaçamento entre os itens do menu*/
+    gap: 20px;
+    
+}
+
+/*caso se queira editar um id precisade usar o #nome_do_id*/
+#linkmenus a {
+    /*comentarios*/
+    /*remove o sublinhado dos links*/
+    text-decoration: none;
+    /*cor dos links*/
+    color: white;
+    /*altera a cor do link ao passar o mouse*/
+    
+    font-size: 25px;
+
+
+}
+/*efeito de hover é quando o mouse passa sobre o link*/
+#linkmenus a:hover {
+    /*comentarios*/
+    /*altera a cor do link ao passar o mouse*/
+    color: #fe0000;
+}
+
+/*efeito de active é quando o link é clicado*/
+#linkmenus a:active {
+    /*comentarios*/
+    /*altera a cor do link quando ele é clicado*/
+    color: #4400ff;
+}
+
+#linkmenus a:focus{
+    /*comentarios*/
+    /*altera a cor do link quando ele está em foco (selecionado)*/
+    color: #000000; 
+
+}/*ao ter o active e focus ao mesmo tempo nos mesmos links, 
+o focus tem prioridade */
