@@ -1,3 +1,20 @@
+
+body {
+    /*robson*/
+    /*comentarios*/
+    /*margem do corpo da página*/
+    margin: 0;
+    /*fonte do corpo da página*/
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
 .Cabeçalho {
     /* Comentarios  */
 
@@ -13,12 +30,15 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 99%;
+    height: 100px;
 
 }
+
 /*caso queira estilizar o menu dentro do cabeçalho prcisa ser
 ponto seguido da classe maior seguido do*/
 
-menu{
+menu {
     /*comentarios*/
     /*remove as bolinhas do menu*/
     list-style: none;
@@ -26,7 +46,7 @@ menu{
     display: flex;
     /*espaçamento entre os itens do menu*/
     gap: 20px;
-    
+
 }
 
 /*caso se queira editar um id precisade usar o #nome_do_id*/
@@ -37,11 +57,12 @@ menu{
     /*cor dos links*/
     color: white;
     /*altera a cor do link ao passar o mouse*/
-    
+
     font-size: 25px;
 
 
 }
+
 /*efeito de hover é quando o mouse passa sobre o link*/
 #linkmenus a:hover {
     /*comentarios*/
@@ -56,10 +77,62 @@ menu{
     color: #4400ff;
 }
 
-#linkmenus a:focus{
+#linkmenus a:focus {
     /*comentarios*/
     /*altera a cor do link quando ele está em foco (selecionado)*/
-    color: #000000; 
+    color: #000000;
 
-}/*ao ter o active e focus ao mesmo tempo nos mesmos links, 
+}
+
+/*ao ter o active e focus ao mesmo tempo nos mesmos links, 
 o focus tem prioridade */
+
+.banner {
+    /*comentarios*/
+
+    width: 100%;
+    height: 300px;
+
+    /*cor de fundo do banner*/
+    background-color: #ff0000;
+    /*cor do texto do banner*/
+    /*alinhamento do texto do banner*/
+    /*tamanho da fonte do banner*/
+    font-size: 50px;
+    /*espaçamento interno do banner*/
+    padding: 50px 0px;
+
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+#Slogan {
+    /*comentarios*/
+    /*tamanho da fonte do slogan*/
+    /*cor do texto do slogan*/
+    color: #ffffff;
+
+    background-color: yellow;
+
+    /*alinhamento do texto do slogan*/
+    text-align: center;
+    /*espaçamento interno do slogan*/
+    padding: 20px 0;
+}
+
+#container1 {
+
+    /*comentarios*/
+    /*tamanho do container do banner*/
+    width: 300px;
+    height: 600px;
+
+    /*cor de fundo do container do banner*/
+    background-color: #4c00ff;
+
+
+}
